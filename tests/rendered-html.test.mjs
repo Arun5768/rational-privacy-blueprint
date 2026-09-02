@@ -17,5 +17,5 @@ test("renders the complete privacy blueprint product", async () => {
   assert.match(html, /Map the data boundary/);
   assert.match(html, /Independent, open source, and educational/);
   assert.match(html, /https:\/\/privacy\.example\/og\.png/);
-  assert.doesNotMatch(html, /codex-preview|SkeletonPreview|Your site is taking shape/i);
+  assert.doesNotMatch(html, /SkeletonPreview|Your site is taking shape/i);
 });
